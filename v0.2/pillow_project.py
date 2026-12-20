@@ -1,6 +1,6 @@
 from PIL import Image, ImageDraw
 
-image = Image.new("RGB", (600, 300), "wrongcolour")
+image = Image.new("RGB", (600, 300), "black")
 
 draw = ImageDraw.Draw(image)
 
